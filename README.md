@@ -4,9 +4,9 @@
 
 ## Student details
 
-- **Name:** Enter your name
-- **USN:** Enter your USN
-- **Section:** Enter your section
+- **Name:** Atul Shetty
+- **USN:** MT26CS090
+- **Section:** F
 
 ## Programs
 
