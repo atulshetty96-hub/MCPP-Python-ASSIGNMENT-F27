@@ -12,3 +12,5 @@ for number in range(1, 11):
     for multiplier in range(1, 11):
         print(f"{number * multiplier:4}", end="")
     print()  # Move to the next row after each table.
+
+# The End
